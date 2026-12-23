@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="assets/monogramme-noir.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Naman Services">
+<meta property="og:description" content="Voituriers salariés, formés et assurés pour les lieux d'accueil d'Abidjan.">
+<style>
+:root { color-scheme: light; padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px); }
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<title>Naman Services</title>
+<meta name="description" content="Naman Services : voituriers salariés, formés et assurés pour les entreprises, hôtels, cliniques et lieux d'accueil d'Abidjan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@500;600&family=Montserrat:wght@300;400;500;600;700&display=swap">
+<style>
+/* Mise en page : colonnes hautes et étroites, comme les barres du monogramme. Bandes noir-smoking qui alternent avec la surface claire ; angles vifs partout. */
+:root {
+  --noir: #1d1d1c;
+  --rouge: #af1d29;
+  --rouge-profond: #8a1520;
+  --blanc: #ffffff;
+  --sur-noir-doux: #c9c4c3;
+  --sur-noir-trait: #3a3837;
+  --surface: #f8f6f6;
+  --carte: #ffffff;
+  --encre: #1d1d1c;
+  --encre-douce: #5d5858;
+  --rouge-texte: #af1d29;
+  --trait: #e2dddc;
+  --trait-fort: #8c8686;
+  --attente: #8a5100; --attente-fond: #fbefdc;
+  --gare: #1d5ea6; --gare-fond: #e4eef9;
+  --restitue: #1e6b44; --restitue-fond: #e3f1e9;
+  --alerte-fond: #f9e6e7;
+  --ombre: 0 1px 2px rgba(29,29,28,0.06), 0 8px 24px rgba(29,29,28,0.08);
+
+  --f-affiche: Anton, "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+  --f-texte: Montserrat, "Helvetica Neue", Arial, sans-serif;
+  --f-donnees: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+
+  --max: 1180px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface: #141413; --carte: #232322; --encre: #f4f2f1; --encre-douce: #b3adac;
+    --rouge-texte: #f0717a; --trait: #353332; --trait-fort: #757070;
+    --attente: #f2ad4e; --attente-fond: #2d2416;
+    --gare: #86b6ee; --gare-fond: #1b2432;
+    --restitue: #6cc99a; --restitue-fond: #1c2a22;
+    --alerte-fond: #301b1d;
+    --ombre: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px rgba(0,0,0,0.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --surface: #141413; --carte: #232322; --encre: #f4f2f1; --encre-douce: #b3adac;
+  --rouge-texte: #f0717a; --trait: #353332; --trait-fort: #757070;
+  --attente: #f2ad4e; --attente-fond: #2d2416;
+  --gare: #86b6ee; --gare-fond: #1b2432;
+  --restitue: #6cc99a; --restitue-fond: #1c2a22;
+  --alerte-fond: #301b1d;
+  --ombre: 0 1px 2px rgba(0,0,0,0.4), 0 8px 24px rgba(0,0,0,0.35);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+body {
+  background: var(--surface); color: var(--encre);
+  font: 400 16px/1.5 var(--f-texte);
+  -webkit-font-smoothing: antialiased;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--noir); }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--encre); outline-offset: 2px; }
+.noir :focus-visible, .entete :focus-visible { outline-color: var(--blanc); }
+
+.wrap {
+  max-width: var(--max); margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+@media (min-width: 720px) { .wrap { padding-left: max(32px, env(safe-area-inset-left, 0px)); padding-right: max(32px, env(safe-area-inset-right, 0px)); } }
+
+/* Type */
+.surtitre { font: 500 12px/16px var(--f-texte); letter-spacing: 0.32em; text-transform: uppercase; color: var(--rouge-texte); margin: 0; }
+.noir .surtitre { color: var(--sur-noir-doux); }
+h1, h2, h3.affiche { font-family: var(--f-affiche); font-weight: 400; text-transform: uppercase; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(44px, 8vw, 96px); line-height: 0.95; letter-spacing: 0.5px; }
+h2 { font-size: clamp(32px, 4.6vw, 52px); line-height: 1.02; letter-spacing: 0.3px; }
+h3 { margin: 0; font-size: 17px; line-height: 24px; font-weight: 700; }
+.chapeau { font-size: clamp(18px, 2vw, 21px); line-height: 1.45; font-weight: 300; max-width: 38em; margin: 0; }
+p { margin: 0; }
+.doux { color: var(--encre-douce); }
+.mono { font-family: var(--f-donnees); font-weight: 600; letter-spacing: 0.06em; }
+
+/* Boutons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 48px; padding: 0 22px; border: 2px solid transparent; border-radius: 0;
+  font: 700 15px/20px var(--f-texte); letter-spacing: 0.04em; text-decoration: none; cursor: pointer;
+  transition: background-color .15s, color .15s, border-color .15s;
+}
+.btn-rouge { background: var(--rouge); color: var(--blanc); }
+.btn-rouge:hover { background: var(--rouge-profond); }
+.btn-ligne { border-color: currentColor; background: transparent; color: var(--encre); }
+.noir .btn-ligne { color: var(--blanc); }
+.btn-ligne:hover { background: var(--encre); color: var(--surface); border-color: var(--encre); }
+.noir .btn-ligne:hover { background: var(--blanc); color: var(--noir); border-color: var(--blanc); }
+.noeud { width: 18px; height: 10px; flex: none; }
+
+/* En-tête */
+.entete { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: var(--noir); color: var(--blanc); border-bottom: 1px solid var(--sur-noir-trait); }
+.entete .wrap { display: flex; align-items: center; gap: 24px; min-height: 68px; }
+.marque { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+.marque img { height: 36px; width: auto; }
+.marque span { font: 500 11px/14px var(--f-texte); letter-spacing: 0.32em; }
+.nav { display: flex; gap: 26px; margin-left: auto; }
+.nav a { font-size: 14px; font-weight: 500; text-decoration: none; color: var(--sur-noir-doux); padding-block: 6px; border-bottom: 2px solid transparent; }
+.nav a:hover { color: var(--blanc); border-bottom-color: var(--rouge); }
+.entete .btn { min-height: 40px; padding: 0 16px; font-size: 14px; }
+.menu-btn { display: none; margin-left: auto; background: none; border: 1px solid var(--sur-noir-trait); color: var(--blanc); min-height: 40px; padding: 0 14px; font: 600 13px var(--f-texte); letter-spacing: 0.08em; cursor: pointer; }
+@media (max-width: 960px) {
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--noir); border-bottom: 1px solid var(--sur-noir-trait);
+    padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 8px 16px; }
+  .nav.ouvert { display: flex; }
+  .nav a { padding-block: 12px; border-bottom: 1px solid var(--sur-noir-trait); }
+  .menu-btn { display: inline-flex; align-items: center; }
+  .entete .btn-devis { display: none; }
+}
+
+/* Bandes */
+.noir { background: var(--noir); color: var(--blanc); }
+section { scroll-margin-top: 76px; }
+.bande { padding-block: clamp(64px, 9vw, 112px); }
+.tete-section { display: grid; gap: 16px; margin-bottom: clamp(36px, 5vw, 56px); max-width: 760px; }
+
+/* Héros */
+.heros { position: relative; overflow: hidden; padding-block: clamp(72px, 10vw, 140px) 0; isolation: isolate; }
+.heros > .wrap { position: relative; z-index: 2; }
+.diapos { position: absolute; inset: 0; z-index: 0; background: var(--noir); }
+.diapo { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity 1.2s ease; }
+.diapo.active { opacity: 1; }
+.diapo img { width: 100%; height: 100%; object-fit: cover; object-position: 70% 40%; transform: scale(1.02); transition: transform 7s ease-out; }
+.diapo.active img { transform: scale(1.08); }
+.diapo figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.voile { position: absolute; inset: 0; background:
+  linear-gradient(90deg, rgba(29,29,28,0.92) 0%, rgba(29,29,28,0.78) 38%, rgba(29,29,28,0.35) 72%, rgba(29,29,28,0.25) 100%),
+  linear-gradient(0deg, rgba(29,29,28,0.95) 0%, rgba(29,29,28,0) 38%); }
+.heros-grille { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; }
+.heros-texte { display: grid; gap: 28px; max-width: 720px; }
+.heros-texte .chapeau { color: #e6e2e1; }
+.heros-texte .chapeau strong { color: var(--blanc); font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.diapo-ctrl { display: flex; align-items: center; gap: 10px; padding-bottom: clamp(40px, 5vw, 64px); margin-top: clamp(16px, 4vw, 48px); }
+.fleche { width: 40px; height: 40px; display: grid; place-items: center; background: rgba(29,29,28,0.5); border: 1px solid rgba(255,255,255,0.35); color: var(--blanc); cursor: pointer; transition: background-color .15s, border-color .15s; }
+.fleche:hover { background: var(--rouge); border-color: var(--rouge); }
+.fleche svg { width: 14px; height: 14px; }
+.point { width: 28px; height: 4px; padding: 0; border: 0; background: rgba(255,255,255,0.4); cursor: pointer; transition: background-color .2s, width .3s; }
+.point.actif { width: 48px; background: var(--rouge); }
+.point { position: relative; } .point::after { content: ""; position: absolute; inset: -12px 0; }
+.legende-diapo { margin-left: 8px; font: 500 11px/14px var(--f-texte); letter-spacing: 0.32em; text-transform: uppercase; color: var(--sur-noir-doux); }
+.chiffres { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid rgba(255,255,255,0.18); background: rgba(29,29,28,0.55); backdrop-filter: blur(6px); }
+.chiffre { padding: 24px 20px 28px 0; display: grid; gap: 6px; align-content: start; }
+.chiffre + .chiffre { padding-left: 20px; border-left: 1px solid var(--sur-noir-trait); }
+.chiffre b { font: 400 40px/1 var(--f-affiche); letter-spacing: 0.5px; font-variant-numeric: tabular-nums; }
+.chiffre span { font-size: 13px; line-height: 18px; color: var(--sur-noir-doux); font-weight: 500; }
+@media (max-width: 860px) {
+  .voile { background: linear-gradient(0deg, rgba(29,29,28,0.96) 0%, rgba(29,29,28,0.72) 45%, rgba(29,29,28,0.55) 100%); }
+  .diapo img { object-position: 60% 40%; }
+  .chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .chiffre:nth-child(3) { padding-left: 0; border-left: 0; }
+  .chiffre:nth-child(n+3) { border-top: 1px solid var(--sur-noir-trait); }
+}
+
+/* Photos : zoom lent, légende qui remonte et filet rouge au survol */
+.photo { position: relative; overflow: hidden; margin: 0; background: var(--noir); color: var(--blanc); }
+.photo img { display: block; width: 100%; height: 100%; object-fit: cover; filter: saturate(0.9) brightness(0.95); transition: transform .8s cubic-bezier(.2,.7,.2,1), filter .5s ease; }
+.photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 20px 18px; background: linear-gradient(0deg, rgba(29,29,28,0.88), rgba(29,29,28,0)); font: 500 11px/16px var(--f-texte); letter-spacing: 0.24em; text-transform: uppercase; transform: translateY(6px); transition: transform .5s cubic-bezier(.2,.7,.2,1), letter-spacing .5s ease; }
+.photo::after { content: ""; position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: var(--rouge); transition: width .6s cubic-bezier(.2,.7,.2,1); z-index: 1; }
+.photo:hover img, .photo:focus-within img { transform: scale(1.07); filter: saturate(1.05) brightness(1.02); }
+.photo:hover figcaption { transform: translateY(0); letter-spacing: 0.32em; }
+.photo:hover::after { width: 100%; }
+.bandeau { grid-column: 1 / -1; aspect-ratio: 1140 / 265; min-height: 180px; max-width: 100%; }
+.bandeau figcaption { padding-left: clamp(20px, 3vw, 32px); }
+
+/* Constat */
+.constat { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); }
+.recit { display: grid; gap: 18px; align-content: start; }
+.recit .lieu { font: 400 28px/1 var(--f-affiche); text-transform: uppercase; letter-spacing: 0.3px; }
+.recit p { font-size: 19px; line-height: 1.6; font-weight: 300; max-width: 32em; }
+.recit p.doux { font-size: 16px; font-weight: 400; }
+.reponse { border-left: 1px solid var(--trait); padding-left: clamp(24px, 4vw, 48px); display: grid; gap: 20px; align-content: start; }
+.liste-traits { list-style: none; padding: 0; margin: 0; display: grid; }
+.liste-traits li { padding-block: 14px; border-top: 1px solid var(--trait); display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 16px; }
+.liste-traits li:last-child { border-bottom: 1px solid var(--trait); }
+.liste-traits b { font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; color: var(--encre-douce); padding-top: 2px; }
+@media (max-width: 760px) {
+  .constat { grid-template-columns: 1fr; }
+  .reponse { border-left: 0; padding-left: 0; }
+  .liste-traits li { grid-template-columns: 1fr; gap: 4px; }
+}
+
+/* Offre */
+.offre { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--encre); }
+.offre article { padding: 28px 24px 32px 0; display: grid; gap: 12px; align-content: start; }
+.offre article + article { padding-left: 24px; border-left: 1px solid var(--trait); }
+.offre .ico { width: 28px; height: 28px; color: var(--rouge-texte); }
+.offre p { color: var(--encre-douce); font-size: 15px; }
+.gratuit { margin-top: 40px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 24px 32px; align-items: center; background: var(--rouge); color: var(--blanc); padding: 28px clamp(20px, 4vw, 40px); }
+.gratuit b { font: 400 clamp(40px, 6vw, 64px)/1 var(--f-affiche); }
+.gratuit p { font-size: 17px; line-height: 1.5; max-width: 34em; }
+.gratuit .btn { background: var(--blanc); color: var(--rouge); }
+.gratuit .btn:hover { background: var(--noir); color: var(--blanc); }
+@media (max-width: 960px) {
+  .offre { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .offre article:nth-child(3) { padding-left: 0; border-left: 0; }
+  .offre article:nth-child(n+3) { border-top: 1px solid var(--trait); }
+  .gratuit { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .offre { grid-template-columns: 1fr; }
+  .offre article, .offre article + article { padding-left: 0; border-left: 0; }
+  .offre article + article { border-top: 1px solid var(--trait); }
+}
+
+/* Parcours */
+.parcours { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; border: 1px solid var(--sur-noir-trait); }
+.colonne { padding: clamp(24px, 3vw, 40px); display: grid; gap: 24px; align-content: start; }
+.colonne + .colonne { border-left: 1px solid var(--sur-noir-trait); }
+.colonne h3 { font: 400 28px/32px var(--f-affiche); text-transform: uppercase; letter-spacing: 0.2px; display: flex; align-items: center; gap: 12px; }
+.etapes { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: e; }
+.etapes li { counter-increment: e; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 14px; padding-block: 14px; border-top: 1px solid var(--sur-noir-trait); }
+.etapes li::before { content: counter(e, decimal-leading-zero); font: 600 13px/22px var(--f-donnees); color: var(--sur-noir-doux); }
+.etapes b { display: block; font-weight: 600; }
+.etapes span { color: var(--sur-noir-doux); font-size: 14px; line-height: 21px; }
+.parcours.avec-photo { grid-template-columns: minmax(220px, 0.7fr) minmax(0, 1fr) minmax(0, 1fr); }
+.parcours .totem { min-height: 100%; }
+.parcours .totem img { object-position: center 35%; }
+@media (max-width: 1040px) {
+  .parcours.avec-photo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .parcours .totem { grid-column: 1 / -1; height: 380px; min-height: 0; }
+  .parcours .totem img { object-position: center 30%; }
+}
+@media (max-width: 820px) {
+  .parcours, .parcours.avec-photo { grid-template-columns: 1fr; }
+  .colonne + .colonne { border-left: 0; border-top: 1px solid var(--sur-noir-trait); }
+}
+
+/* Démo */
+.demo { margin-top: clamp(48px, 6vw, 72px); display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+.demo-intro { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 32px; }
+.demo-intro h3 { font: 400 28px/32px var(--f-affiche); text-transform: uppercase; }
+.demo-intro p { color: var(--sur-noir-doux); font-size: 14px; max-width: 36em; }
+.telephone { background: var(--surface); color: var(--encre); border: 10px solid #000; border-radius: 34px; overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,.45); max-width: 360px; width: 100%; }
+.tel-haut { display: flex; justify-content: space-between; align-items: center; padding: 10px 18px 6px; font: 600 12px var(--f-texte); color: var(--encre); }
+.tel-barre { display: flex; align-items: center; gap: 10px; padding: 10px 18px 14px; border-bottom: 1px solid var(--trait); }
+.tel-barre img { height: 26px; width: auto; }
+.tel-barre span { font: 500 10px/12px var(--f-texte); letter-spacing: 0.3em; text-transform: uppercase; color: var(--encre-douce); }
+.ecran { padding: 22px 18px 24px; display: grid; gap: 16px; min-height: 440px; align-content: start; }
+.ecran h4 { margin: 0; font: 400 26px/30px var(--f-affiche); text-transform: uppercase; letter-spacing: 0.2px; }
+.champ { display: grid; gap: 6px; }
+.champ label { font-size: 13px; line-height: 18px; font-weight: 500; color: var(--encre-douce); }
+.champ input, .champ select, .champ textarea {
+  font: 400 16px/22px var(--f-texte); color: var(--encre); background: var(--carte);
+  border: 1px solid var(--trait-fort); border-radius: 2px; padding: 11px 12px; width: 100%;
+}
+.champ input:focus, .champ select:focus, .champ textarea:focus { outline: 2px solid var(--encre); outline-offset: 1px; border-color: var(--encre); }
+.ecran .btn { width: 100%; }
+.sms { background: var(--carte); border: 1px solid var(--trait); padding: 14px; display: grid; gap: 6px; box-shadow: var(--ombre); }
+.sms small { font-size: 11px; color: var(--encre-douce); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 600; }
+.sms p { font-size: 15px; line-height: 22px; }
+.pin-grand { font: 600 40px/48px var(--f-donnees); letter-spacing: 0.18em; }
+.cases { display: flex; gap: 8px; }
+.cases input { width: 56px; height: 64px; text-align: center; font: 600 32px/1 var(--f-donnees); color: var(--encre); background: var(--carte); border: 1px solid var(--trait-fort); border-radius: 2px; }
+.cases input:focus { outline: 2px solid var(--encre); outline-offset: 1px; }
+.erreur { color: var(--rouge-texte); font-size: 14px; font-weight: 500; }
+.lien { background: none; border: 0; padding: 0; color: var(--rouge-texte); font: 600 14px var(--f-texte); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; justify-self: start; }
+.note-demo { font-size: 12px; color: var(--encre-douce); }
+
+.fiche { background: var(--carte); color: var(--encre); box-shadow: var(--ombre); padding: 24px; display: grid; gap: 18px; }
+.fiche-tete { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.fiche-tete .surtitre { color: var(--encre-douce); }
+.pastille { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 5px 12px; font-size: 13px; font-weight: 600; }
+.pastille svg { width: 14px; height: 14px; }
+.p-vide { background: var(--surface); color: var(--encre-douce); }
+.p-attente { background: var(--attente-fond); color: var(--attente); }
+.p-gare { background: var(--gare-fond); color: var(--gare); }
+.p-restitue { background: var(--restitue-fond); color: var(--restitue); }
+.fiche dl { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--trait); }
+.fiche dl div { padding: 12px 0; border-bottom: 1px solid var(--trait); display: grid; gap: 2px; }
+.fiche dl div:nth-child(odd) { padding-right: 12px; }
+.fiche dl div:nth-child(even) { padding-left: 12px; border-left: 1px solid var(--trait); }
+.fiche dt { font-size: 12px; color: var(--encre-douce); font-weight: 500; }
+.fiche dd { margin: 0; font-weight: 600; font-size: 15px; min-height: 22px; overflow-wrap: anywhere; }
+.journal { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 13px; color: var(--encre-douce); }
+.journal li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 8px; }
+.journal time { font-family: var(--f-donnees); font-weight: 500; color: var(--encre); }
+@media (max-width: 820px) { .demo { grid-template-columns: minmax(0, 1fr); } .telephone { margin-inline: auto; } }
+
+/* Sécurité */
+.secu { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
+.tableau { width: 100%; border-collapse: collapse; font-size: 15px; }
+.tableau th, .tableau td { text-align: left; padding: 14px 12px 14px 0; border-bottom: 1px solid var(--trait); vertical-align: top; }
+.tableau th { width: 38%; font-weight: 600; }
+.tableau td { color: var(--encre-douce); }
+.tableau tr:first-child th, .tableau tr:first-child td { border-top: 2px solid var(--encre); }
+.secours { display: grid; gap: 16px; }
+.secours article { background: var(--carte); border: 1px solid var(--trait); padding: 24px; display: grid; gap: 10px; }
+.secours .surtitre { font-size: 11px; }
+.secours p { color: var(--encre-douce); font-size: 15px; }
+.regle { font-weight: 600; font-size: 15px; display: flex; gap: 10px; align-items: flex-start; }
+.regle svg { flex: none; width: 18px; height: 18px; margin-top: 3px; color: var(--rouge-texte); }
+@media (max-width: 860px) { .secu { grid-template-columns: 1fr; } }
+
+/* Secteurs */
+.secteurs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--sur-noir-trait); border-bottom: 1px solid var(--sur-noir-trait); }
+.secteur { padding: 32px 20px 36px; display: grid; gap: 14px; align-content: start; min-height: 260px; }
+.secteur + .secteur { border-left: 1px solid var(--sur-noir-trait); }
+.secteur h3 { font: 400 26px/1.05 var(--f-affiche); text-transform: uppercase; letter-spacing: 0.3px; }
+.secteur p { font-size: 14px; line-height: 21px; color: var(--sur-noir-doux); }
+.secteur .ico { width: 28px; height: 28px; color: var(--blanc); }
+@media (max-width: 1000px) {
+  .secteurs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .secteur { min-height: 0; }
+  .secteur + .secteur { border-left: 0; }
+  .secteur:nth-child(even) { border-left: 1px solid var(--sur-noir-trait); }
+  .secteur:nth-child(n+3) { border-top: 1px solid var(--sur-noir-trait); }
+  .secteur:last-child { grid-column: 1 / -1; border-left: 0; }
+}
+@media (max-width: 520px) {
+  .secteurs { grid-template-columns: 1fr; }
+  .secteur:nth-child(even) { border-left: 0; }
+  .secteur + .secteur { border-top: 1px solid var(--sur-noir-trait); }
+}
+.citation { margin-top: clamp(48px, 6vw, 72px); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 24px; align-items: center; }
+.citation svg { width: 54px; height: 30px; }
+.citation p { font: 300 clamp(22px, 3vw, 32px)/1.35 var(--f-texte); max-width: 30em; text-wrap: balance; }
+
+/* Équipe & recrutement */
+.duo { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 5vw, 72px); align-items: start; }
+.equipe { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--encre); }
+.equipe li { display: grid; grid-template-columns: 48px minmax(0, 1.2fr) minmax(0, 1fr); gap: 16px; align-items: center; padding-block: 14px; border-bottom: 1px solid var(--trait); }
+.initiales { width: 48px; height: 48px; background: var(--noir); color: var(--blanc); display: grid; place-items: center; font: 400 18px/1 var(--f-affiche); letter-spacing: 1px; }
+.equipe b { display: block; font-weight: 600; }
+.equipe .poste { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rouge-texte); font-weight: 600; }
+.equipe .role { font-size: 14px; color: var(--encre-douce); }
+@media (max-width: 560px) { .equipe li { grid-template-columns: 48px minmax(0, 1fr); } .equipe .role { grid-column: 2; } }
+.recrute { background: var(--noir); color: var(--blanc); padding: clamp(28px, 4vw, 40px); display: grid; gap: 20px; }
+.recrute .portrait { margin: calc(-1 * clamp(28px, 4vw, 40px)) calc(-1 * clamp(28px, 4vw, 40px)) 4px; height: 300px; }
+.recrute .portrait img { object-position: center 25%; }
+.recrute h3 { font: 400 32px/1.05 var(--f-affiche); text-transform: uppercase; }
+.recrute p { color: var(--sur-noir-doux); font-size: 15px; }
+.recrute ul { list-style: none; margin: 0; padding: 0; display: grid; }
+.recrute li { padding-block: 11px; border-top: 1px solid var(--sur-noir-trait); font-size: 15px; display: flex; justify-content: space-between; gap: 16px; }
+.recrute li span { color: var(--sur-noir-doux); text-align: right; }
+@media (max-width: 860px) { .duo { grid-template-columns: 1fr; } }
+
+/* Contact */
+.contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(32px, 5vw, 80px); align-items: start; }
+.contact-texte { display: grid; gap: 20px; }
+.contact-texte ol { margin: 0; padding: 0; list-style: none; display: grid; counter-reset: c; }
+.contact-texte ol li { counter-increment: c; display: grid; grid-template-columns: 36px minmax(0, 1fr); padding-block: 12px; border-top: 1px solid var(--trait); font-size: 15px; }
+.contact-texte ol li::before { content: counter(c, decimal-leading-zero); font: 600 13px/22px var(--f-donnees); color: var(--rouge-texte); }
+.formulaire { background: var(--carte); border: 1px solid var(--trait); padding: clamp(20px, 3vw, 36px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.formulaire .plein { grid-column: 1 / -1; }
+.formulaire textarea { resize: vertical; min-height: 110px; }
+.formulaire .btn { justify-self: start; }
+.retour { grid-column: 1 / -1; padding: 16px; background: var(--restitue-fond); color: var(--restitue); font-weight: 500; font-size: 15px; }
+@media (max-width: 860px) { .contact { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .formulaire { grid-template-columns: 1fr; } .formulaire .btn { width: 100%; } }
+
+/* Pied */
+.pied { padding-block: 56px 40px; }
+.pied-grille { display: grid; grid-template-columns: minmax(0, 1.2fr) repeat(2, minmax(0, 1fr)); gap: 32px; }
+.pied img { width: 220px; max-width: 100%; height: auto; }
+.pied h4 { margin: 0 0 12px; font: 500 11px/14px var(--f-texte); letter-spacing: 0.32em; text-transform: uppercase; color: var(--sur-noir-doux); }
+.pied ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 14px; }
+.pied a { text-decoration: none; color: var(--blanc); }
+.pied a:hover { text-decoration: underline; text-decoration-color: var(--rouge); text-underline-offset: 4px; }
+.pied-marque { display: grid; gap: 24px; align-content: start; }
+.pied .reseaux { display: flex; flex-wrap: wrap; gap: 10px; }
+.reseaux a { width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--sur-noir-trait); color: var(--blanc); transition: background-color .2s, border-color .2s, transform .2s; }
+.reseaux a:hover, .reseaux a:focus-visible { background: var(--rouge); border-color: var(--rouge); transform: translateY(-2px); text-decoration: none; }
+.reseaux svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: square; }
+.reseaux svg .plein { fill: currentColor; }
+.pied-bas { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--sur-noir-trait); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--sur-noir-doux); }
+@media (max-width: 720px) { .pied-grille { grid-template-columns: 1fr 1fr; } .pied-grille > div:first-child { grid-column: 1 / -1; } }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="noeud" viewBox="0 0 36 20"><path d="M0 0 L17 10 L0 20 Z M36 0 L19 10 L36 20 Z" fill="currentColor"/></symbol>
+    <symbol id="i-coche" viewBox="0 0 14 14"><path d="M2.5 7.5 L5.5 10.5 L11.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></symbol>
+    <symbol id="i-horloge" viewBox="0 0 14 14"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M7 4 V7 H9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></symbol>
+    <symbol id="i-p" viewBox="0 0 14 14"><rect x="1.5" y="1.5" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5.5 10.5 V4 H8 A2 2 0 0 1 8 8 H5.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></symbol>
+  </defs>
+</svg>
+
+<header class="entete">
+  <div class="wrap">
+    <a class="marque" href="#accueil" aria-label="Naman Services, accueil">
+      <img src="assets/monogramme-blanc.png" alt="" width="25" height="36">
+      <span>NAMAN&nbsp;SERVICES</span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">MENU</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="#offre">Notre offre</a>
+      <a href="#fonctionnement">Fonctionnement</a>
+      <a href="#securite">Sécurité</a>
+      <a href="#secteurs">Secteurs</a>
+      <a href="#equipe">L'équipe</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-rouge btn-devis" href="#contact">Demander un devis</a>
+  </div>
+</header>
+
+<main>
+  <!-- Héros -->
+  <section class="heros noir" id="accueil" aria-roledescription="carrousel">
+    <div class="diapos" id="diapos">
+      <figure class="diapo active" aria-hidden="false">
+        <img src="assets/hero-clinique.jpg" alt="Totem voiturier Naman Services devant l'entrée d'un centre hospitalier ; un voiturier en uniforme ouvre la portière d'un véhicule." width="1672" height="941" fetchpriority="high">
+        <figcaption>Centre hospitalier</figcaption>
+      </figure>
+      <figure class="diapo" aria-hidden="true">
+        <img src="assets/hero-commerce.jpg" alt="Totem voiturier Naman Services avec QR code devant l'entrée d'un supermarché." width="1672" height="941" loading="lazy">
+        <figcaption>Supermarché</figcaption>
+      </figure>
+      <div class="voile" aria-hidden="true"></div>
+    </div>
+    <div class="wrap">
+      <div class="heros-grille">
+        <div class="heros-texte">
+          <p class="surtitre">Voituriers salariés · Abidjan</p>
+          <h1>L'accueil automobile professionnel</h1>
+          <p class="chapeau">Des voituriers <strong>salariés, formés, assurés et en uniforme</strong>, affectés à votre établissement. Vos visiteurs confient leurs clés, gardent un code PIN et ne paient rien.</p>
+          <div class="actions">
+            <a class="btn btn-rouge" href="#contact"><svg class="noeud" aria-hidden="true"><use href="#noeud"/></svg>Demander un devis</a>
+            <a class="btn btn-ligne" href="#fonctionnement">Voir le parcours client</a>
+          </div>
+        </div>
+        <div class="diapo-ctrl" role="group" aria-label="Choisir une photo">
+          <button type="button" class="fleche" id="d-prec" aria-label="Photo précédente"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9 2 L4 7 L9 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg></button>
+          <button type="button" class="point actif" data-i="0" aria-label="Photo 1 : centre hospitalier" aria-current="true"></button>
+          <button type="button" class="point" data-i="1" aria-label="Photo 2 : supermarché"></button>
+          <button type="button" class="fleche" id="d-suiv" aria-label="Photo suivante"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M5 2 L10 7 L5 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></svg></button>
+          <span class="legende-diapo" id="d-legende">Centre hospitalier</span>
+        </div>
+      </div>
+      <div class="chiffres">
+        <div class="chiffre"><b>0&nbsp;FCFA</b><span>facturé à vos visiteurs</span></div>
+        <div class="chiffre"><b>&lt;&nbsp;2&nbsp;min</b><span>pour déposer ou récupérer un véhicule</span></div>
+        <div class="chiffre"><b>4&nbsp;chiffres</b><span>un code PIN par SMS, sans application à installer</span></div>
+        <div class="chiffre"><b>48&nbsp;h</b><span>avant suppression des données du visiteur</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Constat -->
+  <section class="bande" id="constat">
+    <div class="wrap constat">
+      <div class="recit">
+        <p class="surtitre">Le constat</p>
+        <p class="lieu">Abidjan, le Plateau, 9&nbsp;h&nbsp;15.</p>
+        <p>Un visiteur arrive pour un rendez-vous important. Il cherche une place, se fait klaxonner, finit par se garer de travers. Le vigile ne l'aide pas : ce n'est pas son rôle.</p>
+        <p class="doux">Avant même d'avoir franchi la porte, votre client s'est fait une idée de votre maison. Dans la plupart des établissements, l'accueil automobile reste informel, désorganisé et source de stress.</p>
+      </div>
+      <div class="reponse">
+        <p class="surtitre">Notre réponse</p>
+        <h2>Le service commence au premier contact</h2>
+        <ul class="liste-traits">
+          <li><b>Confort</b><span>Le visiteur descend devant l'entrée. Le voiturier s'occupe du reste.</span></li>
+          <li><b>Sécurité</b><span>Chaque véhicule est tracé : photo, plaque, tag de clé et emplacement exact.</span></li>
+          <li><b>Image</b><span>Un personnel en uniforme, formé à l'accueil, qui porte vos standards jusqu'au parking.</span></li>
+        </ul>
+      </div>
+      <figure class="photo bandeau">
+        <img src="assets/remise-cles.jpg" alt="Un voiturier remet une clé de voiture dans la main d'un client." width="1140" height="265" loading="lazy">
+        <figcaption>La remise des clés, le geste qui fait l'accueil</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Offre -->
+  <section class="bande" id="offre" style="padding-top:0">
+    <div class="wrap">
+      <div class="tete-section">
+        <p class="surtitre">Notre offre</p>
+        <h2>Un service structuré, pas un parking</h2>
+        <p class="chapeau doux">Nous recrutons, formons et encadrons les voituriers. Vous signez un contrat mensuel et vous recevez une équipe dédiée, suivie au quotidien.</p>
+      </div>
+      <div class="offre">
+        <article>
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" aria-hidden="true"><path d="M7 4 L7 24 M21 4 L21 24 M7 4 L14 22 L21 4"/><path d="M11 3 L14 5 L17 3"/></svg>
+          <h3>Voituriers salariés</h3>
+          <p>Formés, assurés et sous contrat. Pas d'intérimaires ni de prestataires informels : nos équipes sont stables et responsables.</p>
+        </article>
+        <article>
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" aria-hidden="true"><rect x="5" y="4" width="18" height="21"/><path d="M11 4 V2 H17 V4"/><circle cx="14" cy="12" r="3"/><path d="M9 20 H19"/></svg>
+          <h3>Uniforme et badge digital</h3>
+          <p>Veste noire, chemise blanche, nœud rouge. Chaque voiturier est identifiable et noté par vos visiteurs.</p>
+        </article>
+        <article>
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" aria-hidden="true"><rect x="7" y="2" width="14" height="24"/><path d="M11 8 H17 M11 12 H17 M11 16 H15"/><path d="M12 22 H16"/></svg>
+          <h3>Application de suivi</h3>
+          <p>Gestion des missions, traçabilité de chaque clé, évaluation du service et rapports de qualité pour votre établissement.</p>
+        </article>
+        <article>
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="square" aria-hidden="true"><path d="M4 18 L6 11 H22 L24 18 V22 H4 Z"/><path d="M8 22 V24 M20 22 V24"/><circle cx="8.5" cy="18" r="1"/><circle cx="19.5" cy="18" r="1"/><path d="M9 7 L10 5 M14 6 V3 M19 7 L18 5"/></svg>
+          <h3>Accueil complet</h3>
+          <p>Accueil du visiteur, stationnement, nettoyage rapide du véhicule sur demande et surveillance jusqu'à la restitution.</p>
+        </article>
+      </div>
+      <div class="gratuit">
+        <b>0&nbsp;FCFA</b>
+        <p>Vos visiteurs ne paient jamais le voiturier. Le service est inclus dans votre contrat : c'est votre attention envers eux, pas un péage.</p>
+        <a class="btn" href="#contact">Étudier mon besoin</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fonctionnement -->
+  <section class="bande noir" id="fonctionnement">
+    <div class="wrap">
+      <div class="tete-section">
+        <p class="surtitre">Fonctionnement</p>
+        <h2>Un QR code, un code PIN, c'est tout</h2>
+        <p class="chapeau" style="color:var(--sur-noir-doux)">Le visiteur n'a ni compte à créer ni application à installer. Il passe 30 secondes sur son téléphone ; le voiturier fait le reste.</p>
+      </div>
+
+      <div class="parcours avec-photo">
+        <figure class="photo totem">
+          <img src="assets/totem.jpg" alt="Totem Naman Services « Voiturier » avec son QR code." width="470" height="810" loading="lazy">
+          <figcaption>Le totem QR code, à l'entrée</figcaption>
+        </figure>
+        <div class="colonne">
+          <h3>Dépôt du véhicule</h3>
+          <ol class="etapes">
+            <li><div><b>Scan du QR code</b><span>Affiché sur un totem à l'entrée de la zone voiturier. Il ouvre une page web mobile.</span></div></li>
+            <li><div><b>Mini-formulaire</b><span>Prénom, numéro de téléphone et, si le visiteur le souhaite, la plaque ou une photo du véhicule.</span></div></li>
+            <li><div><b>Code PIN par SMS</b><span>« Merci Alex. Votre code de récupération est : 2941. Conservez-le jusqu'à la fin de votre visite. »</span></div></li>
+            <li><div><b>Prise en charge</b><span>Le voiturier reçoit la mission, pose un tag code-barres ou NFC sur la clé et l'associe au véhicule.</span></div></li>
+            <li><div><b>Stationnement</b><span>Il gare le véhicule en zone autorisée et enregistre l'emplacement exact : zone, rangée, numéro.</span></div></li>
+          </ol>
+        </div>
+        <div class="colonne">
+          <h3>Récupération</h3>
+          <ol class="etapes">
+            <li><div><b>Nouveau scan du même QR code</b><span>Le visiteur choisit « Récupérer mon véhicule ».</span></div></li>
+            <li><div><b>Saisie du code PIN</b><span>Le système vérifie que le code est actif et retrouve la mission : prénom, heure, photo, plaque.</span></div></li>
+            <li><div><b>Le voiturier est prévenu</b><span>Il reçoit le prénom, la photo du véhicule et son emplacement, puis va le chercher.</span></div></li>
+            <li><div><b>Remise des clés</b><span>Il demande le prénom et le code PIN. S'ils correspondent, il rend les clés et clôture la mission.</span></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="demo" id="demo">
+        <div class="demo-intro">
+          <h3>Essayez le parcours</h3>
+          <p>À gauche, l'écran du visiteur. À droite, la fiche mission que voit le voiturier. Démonstration : aucune donnée n'est envoyée.</p>
+        </div>
+
+        <div class="telephone" aria-label="Écran du visiteur">
+          <div class="tel-haut"><span id="tel-heure">14:32</span><span>4G</span></div>
+          <div class="tel-barre"><img src="assets/monogramme-noir.png" alt="" width="18" height="26"><span>Naman Services · Voiturier</span></div>
+
+          <form class="ecran" id="e-depot" novalidate>
+            <h4>Déposer mon véhicule</h4>
+            <div class="champ"><label for="d-prenom">Prénom</label><input id="d-prenom" autocomplete="off" value="Alex" required></div>
+            <div class="champ"><label for="d-tel">Numéro de téléphone</label><input id="d-tel" inputmode="tel" autocomplete="off" value="07 08 09 10 11" required></div>
+            <div class="champ"><label for="d-plaque">Plaque d'immatriculation (facultatif)</label><input id="d-plaque" autocomplete="off" value="4521 KB 01" style="font-family:var(--f-donnees);font-weight:600;letter-spacing:.06em"></div>
+            <p class="erreur" id="d-erreur" hidden>Indiquez votre prénom et votre numéro de téléphone.</p>
+            <button class="btn btn-rouge" type="submit"><svg class="noeud" aria-hidden="true"><use href="#noeud"/></svg>Déposer mon véhicule</button>
+            <p class="note-demo">Champs pré-remplis pour la démonstration.</p>
+          </form>
+
+          <div class="ecran" id="e-confirm" hidden>
+            <div class="sms">
+              <small>SMS · Naman Services</small>
+              <p>Merci <span data-prenom>Alex</span>. Votre code de récupération est&nbsp;: <b class="mono" data-pin>2941</b>. Conservez-le jusqu'à la fin de votre visite.</p>
+            </div>
+            <h4>C'est noté, <span data-prenom>Alex</span></h4>
+            <p>Votre voiturier va prendre en charge votre véhicule. Gardez votre code PIN pour la récupération.</p>
+            <p class="pin-grand" data-pin aria-label="Votre code PIN">2941</p>
+            <button class="btn btn-ligne" type="button" id="b-recuperer">Récupérer mon véhicule</button>
+          </div>
+
+          <form class="ecran" id="e-pin" hidden novalidate>
+            <h4>Récupérer mon véhicule</h4>
+            <p>Saisissez le code PIN à 4 chiffres reçu par SMS au moment du dépôt.</p>
+            <div class="cases" role="group" aria-label="Code PIN">
+              <input inputmode="numeric" maxlength="1" aria-label="Chiffre 1" id="pin-1">
+              <input inputmode="numeric" maxlength="1" aria-label="Chiffre 2" id="pin-2">
+              <input inputmode="numeric" maxlength="1" aria-label="Chiffre 3" id="pin-3">
+              <input inputmode="numeric" maxlength="1" aria-label="Chiffre 4" id="pin-4">
+            </div>
+            <p class="erreur" id="p-erreur" hidden>Ce code ne correspond pas. Vérifiez le SMS reçu au dépôt.</p>
+            <button class="btn btn-rouge" type="submit"><svg class="noeud" aria-hidden="true"><use href="#noeud"/></svg>Récupérer mon véhicule</button>
+            <button class="lien" type="button" id="b-oubli">Code oublié ?</button>
+            <p class="note-demo" id="p-oubli" hidden></p>
+          </form>
+
+          <div class="ecran" id="e-fin" hidden>
+            <h4>Merci <span data-prenom>Alex</span></h4>
+            <p>Votre voiturier a été notifié. Veuillez patienter quelques instants devant l'entrée.</p>
+            <p class="note-demo">Il vous demandera votre prénom et votre code PIN avant de vous remettre les clés.</p>
+            <button class="btn btn-ligne" type="button" id="b-recommencer">Recommencer la démonstration</button>
+          </div>
+        </div>
+
+        <div class="fiche" aria-live="polite">
+          <div class="fiche-tete">
+            <p class="surtitre">Fiche mission · Application voiturier</p>
+            <span class="pastille p-vide" id="statut"><svg aria-hidden="true"><use href="#i-horloge"/></svg><span>Aucune mission</span></span>
+          </div>
+          <dl>
+            <div><dt>Client</dt><dd id="f-prenom">—</dd></div>
+            <div><dt>Téléphone</dt><dd id="f-tel">—</dd></div>
+            <div><dt>Plaque</dt><dd id="f-plaque" class="mono">—</dd></div>
+            <div><dt>Tag clé</dt><dd id="f-tag" class="mono">—</dd></div>
+            <div><dt>Enregistré à</dt><dd id="f-heure">—</dd></div>
+            <div><dt>Emplacement</dt><dd id="f-place">—</dd></div>
+          </dl>
+          <ul class="journal" id="journal">
+            <li><time>—</time><span>Les étapes de la mission s'affichent ici dès que le visiteur dépose son véhicule.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sécurité -->
+  <section class="bande" id="securite">
+    <div class="wrap">
+      <div class="tete-section">
+        <p class="surtitre">Sécurité et traçabilité</p>
+        <h2>Aucun véhicule ne sort sans vérification</h2>
+      </div>
+      <div class="secu">
+        <div style="overflow-x:auto">
+          <table class="tableau">
+            <tbody>
+              <tr><th scope="row">Côté visiteur</th><td>QR code et formulaire web mobile. Aucune application à installer.</td></tr>
+              <tr><th scope="row">Authentification</th><td>Code PIN à 4 chiffres envoyé par SMS.</td></tr>
+              <tr><th scope="row">Traçabilité</th><td>Photo du véhicule, plaque, tag de clé code-barres ou RFID, emplacement exact.</td></tr>
+              <tr><th scope="row">Côté voiturier</th><td>Application dédiée sur smartphone ou tablette.</td></tr>
+              <tr><th scope="row">Restitution</th><td>Double contrôle du prénom et du code PIN avant la remise des clés.</td></tr>
+              <tr><th scope="row">Données personnelles</th><td>Supprimées 48&nbsp;h après la visite. Numéro de téléphone partiellement masqué pour le voiturier.</td></tr>
+              <tr><th scope="row">Assurance</th><td>Assurance tous risques et protocole de traitement des litiges.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="secours">
+          <article>
+            <p class="surtitre">Cas de secours</p>
+            <h3>Pas de réseau</h3>
+            <p>Une borne d'assistance ou un interphone permet de retrouver la mission à partir du prénom et de l'heure de dépôt. L'opérateur délivre un code de validation à usage unique.</p>
+          </article>
+          <article>
+            <p class="surtitre">Cas de secours</p>
+            <h3>Code PIN perdu</h3>
+            <p>Le visiteur saisit à nouveau son prénom et son numéro : un nouveau code lui est envoyé. À défaut, l'opérateur vérifie la plaque et la photo du véhicule.</p>
+          </article>
+          <p class="regle"><svg aria-hidden="true"><use href="#i-coche"/></svg>Toute restitution exige au moins deux éléments vérifiés et la validation active du voiturier.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Secteurs -->
+  <section class="bande noir" id="secteurs">
+    <div class="wrap">
+      <div class="tete-section">
+        <p class="surtitre">Secteurs</p>
+        <h2>Partout où l'on reçoit</h2>
+      </div>
+      <div class="secteurs">
+        <article class="secteur">
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><path d="M5 25 V5 H23 V25"/><path d="M2 25 H26"/><path d="M9 9 H11 M17 9 H19 M9 14 H11 M17 14 H19"/><path d="M12 25 V19 H16 V25"/></svg>
+          <h3>Hôtels</h3>
+          <p>Hôtels premium et d'affaires : un accueil voiturier à la hauteur de la réception.</p>
+        </article>
+        <article class="secteur">
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><path d="M4 25 V9 H14 V25 M14 25 V3 H24 V25"/><path d="M2 25 H26"/><path d="M7 13 H11 M7 17 H11 M17 7 H21 M17 11 H21 M17 15 H21 M17 19 H21"/></svg>
+          <h3>Entreprises</h3>
+          <p>Sièges et bureaux qui reçoivent cadres, partenaires et clients.</p>
+        </article>
+        <article class="secteur">
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><path d="M4 25 V7 H24 V25"/><path d="M2 25 H26"/><path d="M14 10 V18 M10 14 H18"/></svg>
+          <h3>Cliniques et hôpitaux</h3>
+          <p>Les patients et leurs proches arrivent pressés : on leur épargne la recherche de place.</p>
+        </article>
+        <article class="secteur">
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><path d="M3 11 L14 4 L25 11"/><path d="M5 11 V25 H23 V11"/><path d="M9 25 V16 H19 V25"/></svg>
+          <h3>Centres commerciaux</h3>
+          <p>Centres commerciaux, stades et lieux événementiels, en contrat ou ponctuellement.</p>
+        </article>
+        <article class="secteur">
+          <svg class="ico" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" aria-hidden="true"><path d="M3 25 H25"/><path d="M5 25 V12 H23 V25"/><path d="M3 12 L14 5 L25 12"/><path d="M9 16 V22 M14 16 V22 M19 16 V22"/></svg>
+          <h3>Aéroports et institutions</h3>
+          <p>Administrations, ambassades, terminaux : un accueil ordonné et sécurisé.</p>
+        </article>
+      </div>
+      <div class="citation">
+        <svg viewBox="0 0 36 20" aria-hidden="true" style="color:var(--rouge)"><use href="#noeud"/></svg>
+        <p>Nous n'offrons pas juste un parking : nous offrons une expérience haut de gamme dès le premier contact.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Équipe & recrutement -->
+  <section class="bande" id="equipe">
+    <div class="wrap">
+      <div class="tete-section">
+        <p class="surtitre">L'équipe</p>
+        <h2>Une entreprise ivoirienne, des fondateurs sur le terrain</h2>
+        <p class="chapeau doux">Notre ambition : devenir la référence de l'accueil automobile professionnel en Afrique de l'Ouest, et créer plus de 150 emplois directs et indirects.</p>
+      </div>
+      <div class="duo">
+        <ul class="equipe">
+          <li><span class="initiales" aria-hidden="true">AG</span><div><b>Ayet Assoa Georges</b><span class="poste">CEO</span></div><span class="role">Vision et gestion stratégique</span></li>
+          <li><span class="initiales" aria-hidden="true">OB</span><div><b>Ouattara Sefieh Belogne</b><span class="poste">COO</span></div><span class="role">Opérations et terrain</span></li>
+          <li><span class="initiales" aria-hidden="true">CM</span><div><b>Coulibaly Myriam</b><span class="poste">Commercial</span></div><span class="role">Relations entreprises</span></li>
+          <li><span class="initiales" aria-hidden="true">KC</span><div><b>Kouadio Ilouka Charlene</b><span class="poste">Ressources humaines</span></div><span class="role">Recrutement et formation</span></li>
+          <li><span class="initiales" aria-hidden="true">MB</span><div><b>Mohamed Bamba</b><span class="poste">Communication</span></div><span class="role">Marque et acquisition</span></li>
+          <li><span class="initiales" aria-hidden="true">AD</span><div><b>Achi Delacroix</b><span class="poste">Superviseur terrain</span></div><span class="role">Contrôle qualité</span></li>
+          <li><span class="initiales" aria-hidden="true">KP</span><div><b>Kouakou Ablin Paterne</b><span class="poste">Technique</span></div><span class="role">Application mobile et outils</span></li>
+        </ul>
+        <aside class="recrute" id="recrutement">
+          <figure class="photo portrait">
+            <img src="assets/voiturier.jpg" alt="Voiturier Naman Services en gilet noir et chemise blanche ouvrant la portière d'une berline." width="492" height="671" loading="lazy">
+            <figcaption>En uniforme Naman</figcaption>
+          </figure>
+          <p class="surtitre">Recrutement</p>
+          <h3>Devenez voiturier Naman</h3>
+          <p>Un vrai contrat de travail, une formation complète et un uniforme fourni. Nous recrutons à Abidjan.</p>
+          <ul>
+            <li>Statut<span>Salarié</span></li>
+            <li>Formation initiale<span>Accueil client, gestion des litiges</span></li>
+            <li>Sécurité<span>Conduite et responsabilité</span></li>
+            <li>Permis<span>Via nos auto-écoles partenaires, à tarif réduit</span></li>
+            <li>Évolution<span>Formation continue et primes</span></li>
+          </ul>
+          <a class="btn btn-ligne" href="#contact" style="color:var(--blanc)" data-sujet="recrutement">Postuler</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="bande" id="contact" style="padding-top:0">
+    <div class="wrap contact">
+      <div class="contact-texte">
+        <p class="surtitre">Contact</p>
+        <h2>Parlons de votre accueil</h2>
+        <p class="chapeau doux">Nous lançons le service avec quelques établissements partenaires à Abidjan. Décrivez-nous votre site, nous revenons vers vous avec une proposition.</p>
+        <ol>
+          <li><span>Visite de votre site et étude du flux de visiteurs.</span></li>
+          <li><span>Proposition : nombre de voituriers, horaires, zone de stationnement.</span></li>
+          <li><span>Installation du totem QR code et formation de l'équipe sur place.</span></li>
+          <li><span>Démarrage, puis suivi qualité et évaluations chaque mois.</span></li>
+        </ol>
+      </div>
+      <form class="formulaire" id="form-contact" novalidate>
+        <div class="champ"><label for="c-nom">Nom et prénom</label><input id="c-nom" autocomplete="name" required></div>
+        <div class="champ"><label for="c-ets">Établissement</label><input id="c-ets" autocomplete="organization"></div>
+        <div class="champ"><label for="c-objet">Objet</label>
+          <select id="c-objet">
+            <option value="devis">Demande de devis</option>
+            <option value="evenement">Événement ponctuel</option>
+            <option value="recrutement">Candidature voiturier</option>
+            <option value="autre">Autre demande</option>
+          </select>
+        </div>
+        <div class="champ"><label for="c-secteur">Secteur</label>
+          <select id="c-secteur">
+            <option>Hôtel</option>
+            <option>Entreprise</option>
+            <option>Clinique ou hôpital</option>
+            <option>Centre commercial ou événementiel</option>
+            <option>Institution</option>
+            <option>Autre</option>
+          </select>
+        </div>
+        <div class="champ"><label for="c-tel">Téléphone</label><input id="c-tel" inputmode="tel" autocomplete="tel" placeholder="+225 07 08 09 10 11"></div>
+        <div class="champ"><label for="c-mail">E-mail</label><input id="c-mail" type="email" autocomplete="email"></div>
+        <div class="champ plein"><label for="c-msg">Votre besoin</label><textarea id="c-msg" placeholder="Nombre de visiteurs par jour, horaires, places disponibles…"></textarea></div>
+        <p class="erreur plein" id="c-erreur" hidden>Indiquez votre nom et un moyen de vous joindre (téléphone ou e-mail).</p>
+        <button class="btn btn-rouge" type="submit"><svg class="noeud" aria-hidden="true"><use href="#noeud"/></svg>Envoyer ma demande</button>
+        <p class="retour" id="c-retour" hidden></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="pied noir">
+  <div class="wrap">
+    <div class="pied-grille">
+      <div class="pied-marque">
+        <img src="assets/wordmark-blanc.png" alt="Naman Services" width="1246" height="650">
+        <ul class="reseaux" aria-label="Naman Services sur les réseaux sociaux">
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" class="plein"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5V17M7.5 7v.5M11.5 17v-6.5M11.5 13.5a3 3 0 0 1 6 0V17"/></svg></a></li>
+          <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3c.3 2.4 1.8 4 4 4.2v3.2c-1.5 0-2.9-.5-4-1.3V15a6 6 0 1 1-6-6v3.3A2.7 2.7 0 1 0 13 15V3h3z"/></svg></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Le service</h4>
+        <ul>
+          <li><a href="#offre">Notre offre</a></li>
+          <li><a href="#fonctionnement">Fonctionnement</a></li>
+          <li><a href="#securite">Sécurité</a></li>
+          <li><a href="#secteurs">Secteurs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>La maison</h4>
+        <ul>
+          <li><a href="#equipe">L'équipe</a></li>
+          <li><a href="#recrutement">Recrutement</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>Abidjan, Côte d'Ivoire</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pied-bas">
+      <span>© 2026 Naman Services</span>
+      <span>Voituriers salariés pour l'accueil professionnel</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Menu mobile
+  var mb = document.getElementById('menu-btn'), nav = document.getElementById('nav');
+  mb.addEventListener('click', function () {
+    var o = nav.classList.toggle('ouvert');
+    mb.setAttribute('aria-expanded', o ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function (e) { if (e.target.tagName === 'A') { nav.classList.remove('ouvert'); mb.setAttribute('aria-expanded', 'false'); } });
+
+  // ---- Diaporama de l'accueil ----
+  (function () {
+    var diapos = [].slice.call(document.querySelectorAll('.diapo'));
+    var points = [].slice.call(document.querySelectorAll('.point'));
+    var legende = document.getElementById('d-legende');
+    var heros = document.getElementById('accueil');
+    var reduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var i = 0, minuterie = null, pause = false;
+    function aller(n) {
+      i = (n + diapos.length) % diapos.length;
+      diapos.forEach(function (d, k) { d.classList.toggle('active', k === i); d.setAttribute('aria-hidden', k === i ? 'false' : 'true'); });
+      points.forEach(function (p, k) { p.classList.toggle('actif', k === i); if (k === i) p.setAttribute('aria-current', 'true'); else p.removeAttribute('aria-current'); });
+      legende.textContent = diapos[i].querySelector('figcaption').textContent;
+    }
+    function demarrer() { if (reduit) return; clearInterval(minuterie); minuterie = setInterval(function () { if (!pause && !document.hidden) aller(i + 1); }, 6000); }
+    points.forEach(function (p) { p.addEventListener('click', function () { aller(+p.getAttribute('data-i')); demarrer(); }); });
+    document.getElementById('d-prec').addEventListener('click', function () { aller(i - 1); demarrer(); });
+    document.getElementById('d-suiv').addEventListener('click', function () { aller(i + 1); demarrer(); });
+    heros.addEventListener('mouseenter', function () { pause = true; });
+    heros.addEventListener('mouseleave', function () { pause = false; });
+    heros.addEventListener('focusin', function () { pause = true; });
+    heros.addEventListener('focusout', function () { pause = false; });
+    var x0 = null;
+    heros.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+    heros.addEventListener('touchend', function (e) {
+      if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+      if (Math.abs(dx) > 50) { aller(i + (dx < 0 ? 1 : -1)); demarrer(); }
+    });
+    demarrer();
+  })();
+
+  // Lien « Postuler » : présélectionne l'objet
+  document.querySelectorAll('[data-sujet]').forEach(function (a) {
+    a.addEventListener('click', function () { document.getElementById('c-objet').value = a.getAttribute('data-sujet'); });
+  });
+
+  // ---- Démonstration du parcours ----
+  var $ = function (id) { return document.getElementById(id); };
+  var ecrans = ['e-depot', 'e-confirm', 'e-pin', 'e-fin'];
+  var mission = null, timers = [];
+  function montrer(id) { ecrans.forEach(function (e) { $(e).hidden = e !== id; }); }
+  function heure(d) { return d.getHours() + ' h ' + String(d.getMinutes()).padStart(2, '0'); }
+  function hm(d) { return String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); }
+  $('tel-heure').textContent = hm(new Date());
+
+  var statuts = {
+    vide: ['p-vide', 'i-horloge', 'Aucune mission'],
+    prise: ['p-attente', 'i-horloge', 'En attente de prise en charge'],
+    gare: ['p-gare', 'i-p', 'Véhicule garé'],
+    demande: ['p-attente', 'i-horloge', 'Récupération demandée'],
+    restitue: ['p-restitue', 'i-coche', 'Restitué']
+  };
+  function statut(k) {
+    var s = statuts[k], el = $('statut');
+    el.className = 'pastille ' + s[0];
+    el.innerHTML = '<svg aria-hidden="true"><use href="#' + s[1] + '"/></svg><span>' + s[2] + '</span>';
+  }
+  function journal(txt, vider) {
+    var ul = $('journal');
+    if (vider) ul.innerHTML = '';
+    var li = document.createElement('li');
+    var t = document.createElement('time'); t.textContent = hm(new Date());
+    var s = document.createElement('span'); s.textContent = txt;
+    li.appendChild(t); li.appendChild(s); ul.appendChild(li);
+  }
+  function plus(ms, fn) { timers.push(setTimeout(fn, ms)); }
+  function masquer(tel) {
+    var d = tel.replace(/\D/g, '');
+    return d.length >= 4 ? d.slice(0, 2) + ' •• •• •• ' + d.slice(-2) : tel;
+  }
+  function setTexte(sel, v) { document.querySelectorAll(sel).forEach(function (n) { n.textContent = v; }); }
+
+  $('e-depot').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var p = $('d-prenom').value.trim(), t = $('d-tel').value.trim(), pl = $('d-plaque').value.trim();
+    if (!p || !t) { $('d-erreur').hidden = false; return; }
+    $('d-erreur').hidden = true;
+    var pin = String(Math.floor(1000 + Math.random() * 9000));
+    var tag = String(Math.floor(100 + Math.random() * 900)).padStart(4, '0');
+    mission = { prenom: p, pin: pin };
+    setTexte('[data-prenom]', p); setTexte('[data-pin]', pin);
+    $('f-prenom').textContent = p;
+    $('f-tel').textContent = masquer(t);
+    $('f-plaque').textContent = pl || 'Photo à prendre';
+    $('f-heure').textContent = heure(new Date());
+    $('f-tag').textContent = '—';
+    $('f-place').textContent = '—';
+    statut('prise');
+    journal('Nouvelle mission : ' + p + ' attend à l’entrée.', true);
+    montrer('e-confirm');
+    plus(1400, function () {
+      $('f-tag').textContent = 'TAG N° ' + tag;
+      journal('Clé prise en charge et associée au tag ' + tag + '.');
+    });
+    plus(3000, function () {
+      $('f-place').textContent = 'Zone B, rangée 2, place 14';
+      statut('gare');
+      journal('Véhicule garé. En attente de récupération.');
+    });
+  });
+
+  var cases = [1, 2, 3, 4].map(function (i) { return $('pin-' + i); });
+  cases.forEach(function (c, i) {
+    c.addEventListener('input', function () {
+      c.value = c.value.replace(/\D/g, '').slice(-1);
+      if (c.value && i < 3) cases[i + 1].focus();
+    });
+    c.addEventListener('keydown', function (e) { if (e.key === 'Backspace' && !c.value && i > 0) cases[i - 1].focus(); });
+    c.addEventListener('paste', function (e) {
+      var v = (e.clipboardData.getData('text') || '').replace(/\D/g, '').slice(0, 4);
+      if (!v) return; e.preventDefault();
+      v.split('').forEach(function (d, j) { cases[j].value = d; });
+      cases[Math.min(v.length, 3)].focus();
+    });
+  });
+
+  $('b-recuperer').addEventListener('click', function () {
+    cases.forEach(function (c) { c.value = ''; });
+    $('p-erreur').hidden = true; $('p-oubli').hidden = true;
+    montrer('e-pin'); cases[0].focus();
+  });
+  $('b-oubli').addEventListener('click', function () {
+    var n = $('p-oubli');
+    n.hidden = false;
+    n.textContent = 'Un nouveau code est envoyé par SMS au numéro enregistré. Pour la démonstration, votre code est ' + (mission ? mission.pin : '—') + '.';
+  });
+  $('e-pin').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = cases.map(function (c) { return c.value; }).join('');
+    if (!mission || v !== mission.pin) { $('p-erreur').hidden = false; return; }
+    $('p-erreur').hidden = true;
+    statut('demande');
+    journal('Code PIN vérifié. ' + mission.prenom + ' demande son véhicule.');
+    montrer('e-fin');
+    plus(2200, function () { journal('Prénom et code confirmés à la remise des clés.'); statut('restitue'); journal('Mission clôturée.'); });
+  });
+  $('b-recommencer').addEventListener('click', function () {
+    timers.forEach(clearTimeout); timers = []; mission = null;
+    ['f-prenom', 'f-tel', 'f-plaque', 'f-tag', 'f-heure', 'f-place'].forEach(function (id) { $(id).textContent = '—'; });
+    statut('vide');
+    $('journal').innerHTML = '<li><time>—</time><span>Les étapes de la mission s’affichent ici dès que le visiteur dépose son véhicule.</span></li>';
+    montrer('e-depot');
+  });
+
+  // ---- Formulaire de contact ----
+  $('form-contact').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nom = $('c-nom').value.trim(), tel = $('c-tel').value.trim(), mail = $('c-mail').value.trim();
+    if (!nom || (!tel && !mail)) { $('c-erreur').hidden = false; $('c-retour').hidden = true; return; }
+    $('c-erreur').hidden = true;
+    var r = $('c-retour');
+    r.hidden = false;
+    r.textContent = 'Merci ' + nom.split(' ')[0] + '. Votre demande est prête. Ce formulaire n’est pas encore relié à une messagerie : il le sera à la mise en ligne du site.';
+  });
+})();
+</script>
+</body>
+</html>
